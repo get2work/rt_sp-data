@@ -1,6 +1,6 @@
 # Silver Palace interactive map data
 
-This repository contains the map tiles, marker icons, and location tables for get2work’s unofficial, fan-made Silver Palace interactive map. It contains data, not application code. The project is not affiliated with or endorsed by Elementa.
+This repository contains the map tiles, pictures, icons, and data tables for get2work’s unofficial, fan-made Silver Palace interactive map. It contains data, not application code. The project is not affiliated with or endorsed by Elementa.
 
 **Licensing:** Original get2work contributions explicitly marked [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) may be reused with attribution. That licence does not cover game or wiki imagery, logos, or third-party icons. Those remain subject to their respective rights holders’ terms; see the [third-party notices](assets/THIRD_PARTY.md) and the [Lucide and Feather licence notices](assets/icons/ui/LICENSE).
 
