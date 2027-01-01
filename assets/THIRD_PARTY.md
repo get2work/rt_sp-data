@@ -8,7 +8,7 @@ Much of this material depicts Silver Palace; its art and data belong to their re
 | `assets/atlas/index.tsv` | The places, names and categories of the same map |
 | `assets/atlas/places.txt` | World/teleport positions derived from local Silver Palace game tables, not from the wiki POI dataset |
 | `assets/atlas/icons/`, `assets/atlas/pins/` | The wiki's category icons; `pins/` adds an outline. Not from the wiki: `chest` and `teleporter` are the game's own icons; since 2026-12-31 `postbox`, `festive-chest` and the pin `safe` are pictures of the game's own props, rendered from its models and textures, and the pins `npc`, `item`, `player`, `other` and `summon` are made from its own artwork (`summon`: the game's hound symbol on a plate drawn for this project); `streetside-gossip` is the game's own map marker, redrawn from it at a higher resolution; the pin `hook-point` is the game's own grapple-point marker, put together from its two textures; `rescue-hostages` and `special-response` are drawn for this project; the pins `chest`, `chest_basic`, `chest_fine`, `chest_luxury` and `puzzle` were supplied by the project's owner |
-| `assets/tables/` | Names, texts, positions and numbers out of the game's own tables |
+| `assets/tables/` | Names, texts, positions and numbers out of the game's own tables; `inventory.tsv` also holds short skill summaries written for this project |
 | `assets/items/` | The game's own item icons |
 | `assets/characters/` | Character portraits of the game, made smaller from the pictures in https://github.com/Argent-evidence/evidence |
 | `assets/enemies/` | The game's own enemy pictures, made smaller |

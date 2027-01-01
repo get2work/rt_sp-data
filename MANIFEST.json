@@ -1,10 +1,10 @@
 {
- "version": "0.3.0-beta",
+ "version": "1.0.0",
  "files": [
   {
    "path": "assets/THIRD_PARTY.md",
-   "size": 3879,
-   "sha256": "f431e227392a9f0467e75eba654a3f2adec633c06b2d4c2e953fccd3570308df"
+   "size": 3954,
+   "sha256": "14c7954691fa8edf3a6aaa1b617551bdb7d3831206610bd8074aae95a9cac44c"
   },
   {
    "path": "assets/atlas/floors/sewer-central-toroid.png",
